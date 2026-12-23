@@ -37,8 +37,8 @@ split the secondary material into another post or a link instead of adding categ
    bin/new-post --no-preview --category <tutorials|how-to-guides|reference|explanation> <slug>
    ```
 
-4. Use the `Created <path>` output as the page bundle. Edit that bundle's `index.md`;
-   images belong in its `images/` directory.
+4. Edit the Markdown file identified by the `Created <path>` output. Its containing
+   directory is the page bundle; images belong in that directory's `images/` subdirectory.
 5. Replace all placeholder content from the archetype. Give the post a specific title and
    useful summary, preserve its generated date and timestamped directory, keep exactly one
    category, replace the placeholder tags, and update the thumbnail description if its
