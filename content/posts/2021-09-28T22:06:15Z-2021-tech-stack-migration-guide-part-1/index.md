@@ -4,7 +4,7 @@ slug: 2021-tech-stack-migration-guide-domains
 date: 2021-09-28T18:06:15-04:00
 #summary: REPLACEME (if left commented, it'll default to the first bit of the content itself)
 publishdate: 2021-09-28T18:06:15-04:00
-categories: ["guides"]
+categories: ["how-to guides"]
 tags: ["domains", "migration", "cloudflare", "namecheap", "domain registrar"]
 thumbnail: "images/looking-back-meme.jpg"
 thumbnail_alt_text: "Doing a bunch of work 'for the principle of the matter' should be on my tombstone"

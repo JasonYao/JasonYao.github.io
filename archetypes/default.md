@@ -4,7 +4,7 @@ slug: {{ .File.TranslationBaseName | replaceRE "^.{1,21}" "" }}
 date: {{ .Date }}
 #summary: REPLACEME (if left commented, it'll default to the first bit of the content itself)
 publishdate: {{ .Date }}
-categories: ["development practices", "tutorial", "tips & tricks", "portfolio"]
+categories: ["explanation"]
 tags: ["replaceme", "todo"]
 #thumbnail: "assets/posts/{{ .Name }}/hero.jpg"
 thumbnail: "global/default-hamilton.png"

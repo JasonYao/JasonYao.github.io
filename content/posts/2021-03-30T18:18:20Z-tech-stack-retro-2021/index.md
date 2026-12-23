@@ -4,7 +4,7 @@ slug: tech-stack-retro-2021
 date: 2021-03-31T02:18:20+08:00
 #summary: REPLACEME (if left commented, it'll default to the first bit of the content itself)
 publishdate: 2021-03-31T02:18:20+08:00
-categories: ["updates"]
+categories: ["explanation"]
 tags: ["meta", "personal site"]
 #thumbnail: "assets/posts/2021-03-30T18:18:20Z-hello-there-again/hero.jpg"
 thumbnail: "images/annual-site-bill.png"

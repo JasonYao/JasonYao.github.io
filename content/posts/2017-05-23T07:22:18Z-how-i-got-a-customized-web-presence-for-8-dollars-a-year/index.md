@@ -4,7 +4,7 @@ slug: how-i-got-a-customized-online-presence-for-11-dollars-a-year
 date: 2017-05-23T07:22:18Z
 #summary: REPLACEME (if left commented, it'll default to the first bit of the content itself)
 publishdate: 2017-05-23T07:22:18Z
-categories: ["guides"]
+categories: ["how-to guides"]
 tags: ["meta", "personal site"]
 #thumbnail: "assets/posts/2021-04-01T07:22:18Z-maximizing-laziness-in-the-online-world/hero.jpg"
 thumbnail: "images/namecheap/namecheap-domain-2016-price.png"
