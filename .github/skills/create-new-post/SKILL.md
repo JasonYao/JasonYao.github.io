@@ -53,4 +53,4 @@ split the secondary material into another post or a link instead of adding categ
 
 - Confirm the post has exactly one of the four categories.
 - Confirm links, code, commands, and image paths are appropriate for the post.
-- Run `bin/build` and `bin/validate` before completing the work.
+- Run `HUGO_BUILDDRAFTS=true bin/build` and then `bin/validate` before completing the work so the new draft is rendered and checked without publishing it.
