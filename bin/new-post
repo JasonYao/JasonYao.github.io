@@ -6,35 +6,128 @@
 # Original script from https://docspring.com/blog/posts/adding-a-timestamp-to-hugo-post-filenames/
 #
 # Usage:
-#   - From the repo root, run bin/new-post.sh <title-name>
+#   - From the repo root, run bin/new-post [--no-preview] [--category <category>] <post-slug>
 #     - DON'T suffix with .md!
-#   - E.g. `bin/new-post.sh hello-world`
+#   - E.g. `bin/new-post --category how-to-guides hello-world`
 ##
 
 # Fails script if any line below fails
 set -e
 
-POST_SLUG="$1"
+usage() {
+  cat <<'EOF'
+Usage: bin/new-post [--no-preview] [--category <category>] <post-slug>
+
+Categories: tutorials, how-to-guides, reference, explanation
+EOF
+}
+
+PREVIEW=true
+POST_CATEGORY=
+POST_SLUG=
+
+while [ "$#" -gt 0 ]; do
+  case "$1" in
+    --no-preview)
+      PREVIEW=false
+      shift
+      ;;
+    --category)
+      if [ -z "$2" ]; then
+        echo "Missing value for --category" >&2
+        usage >&2
+        exit 2
+      fi
+      POST_CATEGORY="$2"
+      shift 2
+      ;;
+    -h|--help)
+      usage
+      exit 0
+      ;;
+    -*)
+      echo "Unknown option: $1" >&2
+      usage >&2
+      exit 2
+      ;;
+    *)
+      if [ -n "$POST_SLUG" ]; then
+        echo "Only one post slug may be provided" >&2
+        usage >&2
+        exit 2
+      fi
+      POST_SLUG="$1"
+      shift
+      ;;
+  esac
+done
+
 if [ -z "$POST_SLUG" ]; then
-  read -p "Post Name (e.g. your-new-post): " POST_SLUG
+  read -r -p "Post Name (e.g. your-new-post): " POST_SLUG
 fi
 
-TIMESTAMP=`date -u +"%Y-%m-%dT%H:%M:%SZ"`
+if [[ ! "$POST_SLUG" =~ ^[a-z0-9]+(-[a-z0-9]+)*$ ]]; then
+  echo "Post slug must contain lowercase letters, numbers, and single hyphens only" >&2
+  exit 2
+fi
+
+case "$POST_CATEGORY" in
+  "")
+    ;;
+  tutorials|reference|explanation)
+    ;;
+  how-to-guides)
+    POST_CATEGORY="how-to guides"
+    ;;
+  *)
+    echo "Unknown category: $POST_CATEGORY" >&2
+    usage >&2
+    exit 2
+    ;;
+esac
+
+TIMESTAMP=$(date -u +"%Y-%m-%dT%H:%M:%SZ")
 POST_FILENAME="${TIMESTAMP}-${POST_SLUG}.md"
-SLUG_PREFIX=`date -u +"%Y/%m/%d"`
+POST_DIRECTORY="content/posts/${TIMESTAMP}-${POST_SLUG}"
+POST_PATH="${POST_DIRECTORY}/index.md"
+SLUG_PREFIX=$(date -u +"%Y/%m/%d")
 
 hugo new "posts/${POST_FILENAME}"
-mkdir -p content/posts/${TIMESTAMP}-${POST_SLUG}/images
-mv content/posts/${POST_FILENAME} content/posts/${TIMESTAMP}-${POST_SLUG}/index.md
+mkdir -p "${POST_DIRECTORY}/images"
+mv "content/posts/${POST_FILENAME}" "$POST_PATH"
+
+if [ -n "$POST_CATEGORY" ]; then
+  awk -v category="$POST_CATEGORY" '
+    /^categories:/ {
+      print "categories: [\"" category "\"]"
+      next
+    }
+    { print }
+  ' "$POST_PATH" > "${POST_PATH}.tmp"
+  mv "${POST_PATH}.tmp" "$POST_PATH"
+fi
+
+echo "Created ${POST_PATH}"
+
+if [ "$PREVIEW" = false ]; then
+  exit 0
+fi
+
 (
   sleep 0.2 &&
   echo "Opening localhost:1313/posts/${SLUG_PREFIX}/${POST_SLUG}/" &&
+  command -v open > /dev/null &&
   open "http://localhost:1313/posts/${SLUG_PREFIX}/${POST_SLUG}/"
 ) &
 (
   sleep 0.5 &&
-  echo "Opening blog/content/posts/${SLUG_PREFIX}/${POST_FILENAME}" &&
-  open "content/posts/${POST_FILENAME}" &
+  echo "Opening ${POST_PATH}" &&
+  command -v open > /dev/null &&
+  open "$POST_PATH"
 ) &
-pgrep -x hugo > /dev/null && echo "Hugo is already running!" || hugo server -D
+if pgrep -x hugo > /dev/null; then
+  echo "Hugo is already running!"
+else
+  hugo server -D
+fi
 sleep 1

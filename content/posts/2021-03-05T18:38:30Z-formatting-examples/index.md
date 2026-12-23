@@ -4,7 +4,7 @@ slug: 2021-03-05T18:38:30Z-hello-world
 date: 2021-03-04T02:38:30+08:00
 summary: An example post for metadata purposes to see how things render
 publishdate: 2021-03-05T02:38:30+08:00
-categories: ["development practices", "tutorial", "tips & tricks", "portfolio"]
+categories: ["reference"]
 tags: ["replaceme", "todo"]
 #thumbnail: "assets/posts/2021-03-05T18:38:30Z-hello-world/hero.jpg"
 thumbnail: "global/default-hamilton.png"
