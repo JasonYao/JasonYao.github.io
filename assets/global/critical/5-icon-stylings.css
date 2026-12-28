@@ -5,3 +5,15 @@
     height: 1em;
     fill: currentColor
 }
+
+.svg-icon-3em {
+    width: 3em;
+    height: 3em;
+}
+
+.icon-definitions {
+    position: absolute;
+    width: 0;
+    height: 0;
+    overflow: hidden;
+}

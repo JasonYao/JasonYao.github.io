@@ -1,1 +1,1 @@
-<span style="background-color: {{ (.Get "bg-color") }}; color: {{ (.Get "text-color") }};">{{ (.Get "text") }}</span>
+<span class="colored colored-bg-{{ (.Get "bg-color") | anchorize }} colored-text-{{ (.Get "text-color") | anchorize }}">{{ (.Get "text") }}</span>

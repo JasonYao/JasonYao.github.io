@@ -12,6 +12,9 @@ summarylength = 10
 enableEmoji = true
 enableRobotsTXT = true
 
+[minify.tdewolff.html]
+keepQuotes = true
+
 [markup]
   [markup.highlight]
     lineNos = true
