@@ -146,6 +146,30 @@ h1, h2, h3, h4, h5 {
     color: var(--heading-color);
 }
 
+.text-heading-color {
+    color: var(--heading-color);
+}
+
+.colored-bg-red {
+    background-color: red;
+}
+
+.colored-bg-green {
+    background-color: green;
+}
+
+.colored-bg-var--background-color {
+    background-color: var(--background-color);
+}
+
+.colored-text-white {
+    color: white;
+}
+
+.colored-text-red {
+    color: red;
+}
+
 .list-with-title .listing-title {
     color: var(--heading-color);
 }
