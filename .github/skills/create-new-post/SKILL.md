@@ -12,7 +12,7 @@ Choose exactly one category based on what the reader needs from the post:
 - **tutorials** (`--category tutorials`): learning-oriented. Lead a beginner through a
   complete, reproducible lesson so they learn by doing. Use a concrete starting point,
   a known-good sequence, visible checkpoints, and one reliable outcome.
-- **guide** (`--category guide`): task-oriented. Help a reader who already
+- **guides** (`--category guides`): task-oriented. Help a reader who already
   has context complete one specific real-world goal. State prerequisites, give concise
   ordered steps, and include only the variations and troubleshooting needed for that task.
 - **reference** (`--category reference`): information-oriented. Describe facts in a form
@@ -34,7 +34,7 @@ split the secondary material into another post or a link instead of adding categ
 3. Run the helper instead of invoking Hugo or creating content files manually:
 
    ```sh
-   bin/new-post --no-preview --category <tutorials|guide|reference|explanation> <slug>
+   bin/new-post --no-preview --category <tutorials|guides|reference|explanation> <slug>
    ```
 
 4. Edit the Markdown file identified by the `Created <path>` output. Its containing

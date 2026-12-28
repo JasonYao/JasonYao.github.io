@@ -8,7 +8,7 @@
 # Usage:
 #   - From the repo root, run bin/new-post [--no-preview] [--category <category>] <post-slug>
 #     - DON'T suffix with .md!
-#   - E.g. `bin/new-post --category guide hello-world`
+#   - E.g. `bin/new-post --category guides hello-world`
 ##
 
 # Fails script if any line below fails
@@ -18,7 +18,7 @@ usage() {
   cat <<'EOF'
 Usage: bin/new-post [--no-preview] [--category <category>] <post-slug>
 
-Categories: tutorials, guide, reference, explanation
+Categories: tutorials, guides, reference, explanation
 EOF
 }
 
@@ -76,8 +76,8 @@ case "$POST_CATEGORY" in
     ;;
   tutorials|reference|explanation)
     ;;
-  guide)
-    POST_CATEGORY="guide"
+  guides)
+    POST_CATEGORY="guides"
     ;;
   *)
     echo "Unknown category: $POST_CATEGORY" >&2
