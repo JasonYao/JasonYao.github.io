@@ -12,7 +12,7 @@ Choose exactly one category based on what the reader needs from the post:
 - **tutorials** (`--category tutorials`): learning-oriented. Lead a beginner through a
   complete, reproducible lesson so they learn by doing. Use a concrete starting point,
   a known-good sequence, visible checkpoints, and one reliable outcome.
-- **how-to guides** (`--category how-to-guides`): task-oriented. Help a reader who already
+- **guide** (`--category guide`): task-oriented. Help a reader who already
   has context complete one specific real-world goal. State prerequisites, give concise
   ordered steps, and include only the variations and troubleshooting needed for that task.
 - **reference** (`--category reference`): information-oriented. Describe facts in a form
@@ -34,7 +34,7 @@ split the secondary material into another post or a link instead of adding categ
 3. Run the helper instead of invoking Hugo or creating content files manually:
 
    ```sh
-   bin/new-post --no-preview --category <tutorials|how-to-guides|reference|explanation> <slug>
+   bin/new-post --no-preview --category <tutorials|guide|reference|explanation> <slug>
    ```
 
 4. Edit the Markdown file identified by the `Created <path>` output. Its containing
@@ -45,7 +45,7 @@ split the secondary material into another post or a link instead of adding categ
    image changes. Keep `draft: true` unless the request explicitly publishes the post.
 6. Write to the selected Divio type:
    - A tutorial promises a lesson and ends with a working result.
-   - A how-to guide promises an outcome and ends when the task is complete.
+   - A guide promises an outcome and ends when the task is complete.
    - Reference material is factual, predictable, and easy to scan.
    - An explanation builds a mental model and acknowledges relevant tradeoffs.
 

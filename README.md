@@ -58,7 +58,7 @@ hugo server -D
 
 ### Create a new post
 ```sh
-bin/new-post --no-preview --category how-to-guides your-new-post
+bin/new-post --no-preview --category guide your-new-post
 
 # To be prompted for a slug and start the local preview:
 bin/new-post
