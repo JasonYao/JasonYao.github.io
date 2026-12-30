@@ -1,7 +1,6 @@
 {
   "extends": ["html-validate:recommended"],
   "rules": {
-    "element-permitted-content": "off",
     "element-required-content": "off",
     "long-title": "off",
     "no-implicit-close": "off",
