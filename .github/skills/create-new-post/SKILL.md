@@ -35,6 +35,9 @@ split the secondary material into another post or a link instead of adding categ
 
    ```sh
    bin/new-post --no-preview --category <tutorials|guides|reference|explanation> <slug>
+
+   # E.g.
+   bin/new-post --no-preview --category guides nixos-openwrt-configuration
    ```
 
 4. Edit the Markdown file identified by the `Created <path>` output. Its containing
