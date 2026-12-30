@@ -58,6 +58,7 @@ what you're _not_ solving for, as much as it is the problem itself.
 **Current Time Spent on Maintenance: 0 hours**
 
 Here's what the network request looks like from a user
+
 {{<figure src="images/overview/general-web-request-overview.svg" title="Your standard CDN-fronted, static site solution">}}
 
 The thing to note here is that there's nothing backing the webhost here-
@@ -67,6 +68,7 @@ to serve its content.
 
 To actually update the content, the developer user flow looks like this
 (note that everything in this diagram is automated after pushing to Github):
+
 {{< figure src="images/overview/general-developer-content-update-overview-2016.svg" title="(Ab)using Github by using source control for full site deployments (and rollbacks if necessary)" >}}
 
 This setup comes with some nice benefits:
