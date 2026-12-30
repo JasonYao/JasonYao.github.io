@@ -1,13 +1,13 @@
 {
     "git_information": {
-        "short_hash": "c3ec7b3",
-        "commit_timestamp": "2026-11-12T04:50:02Z",
-        "author": "Copilot <198982749+Copilot@users.noreply.github.com>",
-        "full_hash": "c3ec7b3da2a87f131bafcf80336d846ab6f1dab4",
-        "subject": "Enable two HTML validation rules (#86)",
-        "commit_link": "https://github.com/JasonYao/JasonYao.github.io/commit/c3ec7b3da2a87f131bafcf80336d846ab6f1dab4"
+        "short_hash": "4b1a09b",
+        "commit_timestamp": "2026-12-30T17:40:35Z",
+        "author": "Jason Yao <Hello@JasonYao.com>",
+        "full_hash": "4b1a09b6f746381b0c8a5c54e100ef67d95a2345",
+        "subject": "Add Copilot skill for Divio-classified post authoring (#88)",
+        "commit_link": "https://github.com/JasonYao/JasonYao.github.io/commit/4b1a09b6f746381b0c8a5c54e100ef67d95a2345"
     },
     "deployment_information": {
-        "build_time": "2026-11-12T04:50:02Z"
+        "build_time": "2026-12-30T17:40:35Z"
     }
 }
