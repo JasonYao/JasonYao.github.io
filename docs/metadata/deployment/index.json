@@ -1,13 +1,13 @@
 {
     "git_information": {
-        "short_hash": "4b1a09b",
-        "commit_timestamp": "2026-12-30T17:40:35Z",
-        "author": "Jason Yao <Hello@JasonYao.com>",
-        "full_hash": "4b1a09b6f746381b0c8a5c54e100ef67d95a2345",
-        "subject": "Add Copilot skill for Divio-classified post authoring (#88)",
-        "commit_link": "https://github.com/JasonYao/JasonYao.github.io/commit/4b1a09b6f746381b0c8a5c54e100ef67d95a2345"
+        "short_hash": "fe03bfe",
+        "commit_timestamp": "2026-12-30T17:50:04Z",
+        "author": "JasonYao <3739191+JasonYao@users.noreply.github.com>",
+        "full_hash": "fe03bfe029b662ac6aed7f9ac4d589685fefdb4d",
+        "subject": "Enable attr quote and inline style checks",
+        "commit_link": "https://github.com/JasonYao/JasonYao.github.io/commit/fe03bfe029b662ac6aed7f9ac4d589685fefdb4d"
     },
     "deployment_information": {
-        "build_time": "2026-12-30T17:40:35Z"
+        "build_time": "2026-12-30T17:50:04Z"
     }
 }
