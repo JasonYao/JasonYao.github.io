@@ -57,6 +57,7 @@ what you're _not_ solving for, as much as it is by the problem itself.
 
 ## Tech Stack Architecture
 Here's what the network request looks like from a user
+
 {{<figure src="images/general-web-request-overview.svg" title="Your standard CDN-fronted, static site solution">}}
 
 The thing to note here is that there's **nothing** backing the webhost here-
@@ -66,9 +67,11 @@ to serve its content.
 
 To actually update the content, the developer user flow used to look like
 this (note that everything in this diagram is automated):
+
 {{<figure src="images/general-developer-content-update-overview-2017.svg" title="(Ab)using Github by using source control for full site deployments (and rollbacks if necessary)">}}
 
 Now in 2021, it's been consolidated a bit but the general approach is still the same
+
 {{<figure src="images/general-developer-content-update-overview-2021.svg" title="Basically the same as in 2017 just with different service providers. The fact that all of this is free still kinda blows my mind a bit, and the fact that it's all automated feels great">}}
 
 ## Tech Stack Comparison
